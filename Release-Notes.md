@@ -2,3 +2,10 @@ Welcome to the release notes for this App. Below you will find an overview of al
 
 # v0.0.1
 **2023-04-07**
+
+First version of the app. Be careful as it is a pre-release version so things might be broken.
+
+# v0.0.2
+**2023-04-13**
+
+Refresh the model when a new preset is selected
